@@ -1,0 +1,2 @@
+// Add Prettier formatting configuration
+export const FEATURE_TAG = 'feat/prettier-config';
