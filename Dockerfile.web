@@ -1,0 +1,2 @@
+// Add Nginx multi-stage Dockerfile for Vite frontend
+export const FEATURE_TAG = 'feat/dockerfile-web';
