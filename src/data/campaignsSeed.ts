@@ -1,0 +1,51 @@
+import type { BloodDriveCampaign } from '../types';
+
+const now = Date.now();
+
+export const CAMPAIGNS_SEED: BloodDriveCampaign[] = [
+  {
+    id: 'CMP-01',
+    title: 'CyberTowers Mega Blood & Platelet Drive',
+    organizer: 'LifeLink Corporate Coalition',
+    hospitalId: 'HOSP-05',
+    locationName: 'Mindspace Concourse Hall B',
+    city: 'Gachibowli',
+    startsAt: new Date(now - 2 * 3600000).toISOString(),
+    endsAt: new Date(now + 6 * 3600000).toISOString(),
+    targetUnits: 120,
+    collectedUnits: 74,
+    registeredDonors: 108,
+    priorityGroups: ['O-', 'O+', 'B-'],
+    status: 'ACTIVE',
+  },
+  {
+    id: 'CMP-02',
+    title: 'Metro University Youth Donor Rally',
+    organizer: 'RedCross Campus Chapter',
+    hospitalId: 'HOSP-02',
+    locationName: 'Central Campus Auditorium',
+    city: 'Hyderabad',
+    startsAt: new Date(now + 24 * 3600000).toISOString(),
+    endsAt: new Date(now + 32 * 3600000).toISOString(),
+    targetUnits: 90,
+    collectedUnits: 0,
+    registeredDonors: 63,
+    priorityGroups: ['O-', 'A-', 'AB-'],
+    status: 'UPCOMING',
+  },
+  {
+    id: 'CMP-03',
+    title: 'Secunderabad Rail & Transit Drive',
+    organizer: 'Lifeline Civic Volunteers',
+    hospitalId: 'HOSP-04',
+    locationName: 'Station Plaza Mobile Bus #2',
+    city: 'Secunderabad',
+    startsAt: new Date(now + 72 * 3600000).toISOString(),
+    endsAt: new Date(now + 80 * 3600000).toISOString(),
+    targetUnits: 75,
+    collectedUnits: 0,
+    registeredDonors: 41,
+    priorityGroups: ['O+', 'A+', 'B+'],
+    status: 'UPCOMING',
+  },
+];
