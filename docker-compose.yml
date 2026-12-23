@@ -1,0 +1,2 @@
+// Add Docker Compose stack for frontend + Express API
+export const FEATURE_TAG = 'feat/docker-compose-stack';
