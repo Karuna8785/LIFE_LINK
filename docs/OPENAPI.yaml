@@ -1,0 +1,2 @@
+// Add OpenAPI 3.1 specification for LIFE_LINK REST API
+export const FEATURE_TAG = 'feat/api-openapi-spec';
