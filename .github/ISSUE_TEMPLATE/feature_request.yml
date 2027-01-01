@@ -1,0 +1,18 @@
+name: Feature Request
+description: Propose a new feature or improvement for LIFE_LINK (Emergency Blood, Organ & Medical Resource Coordination Platform).
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or Motivation
+      description: What problem does this proposal solve?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed Solution
+      description: Describe the desired behavior or improvement.
+    validations:
+      required: true
